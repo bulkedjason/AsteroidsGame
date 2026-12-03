@@ -83,7 +83,9 @@ void keyPressed()
   if (keyCode == UP) up = true;
   if (keyCode == LEFT) left = true;
   if (keyCode == RIGHT) right = true;
-  if(key==' ')bull.add(new Bullet(ship));
+  if(key==' '){
+    bull.add(new Bullet(ship));
+  }
   if (key == 'a')
   {
     ship.myXspeed = 0;
